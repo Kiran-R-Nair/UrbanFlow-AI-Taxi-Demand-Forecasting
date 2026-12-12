@@ -1,0 +1,16 @@
+{
+    "project": "UrbanFlow AI",
+    "selected_model": "XGBoost",
+    "selection_basis": "Validation-selected; confirmed on reserved test data",
+    "test_observations": 176064,
+    "taxi_zones": 262,
+    "test_mae": 1.7423055171966553,
+    "test_rmse": 5.379690208733525,
+    "test_wape_percent": 19.3900321961521,
+    "within_5_pickups_percent": 91.03223827699018,
+    "positive_demand_mae": 4.416716051021557,
+    "high_demand_mae": 15.894302524424647,
+    "requires_observed_history": true,
+    "model_artifact": "Models/urbanflow_xgboost_candidate.json",
+    "metadata_artifact": "Models/urbanflow_xgboost_metadata.json"
+}
